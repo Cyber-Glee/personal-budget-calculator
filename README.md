@@ -87,7 +87,3 @@ personal-budget-calculator/
 ## Limitations and next steps
 
 No bank sync, persistent storage, authentication or multi-user support. This is not a production financial system. The draft academic requirements left stakeholder approvals, interface style, rounding and invalid-selection behavior open. The prototype makes explicit decisions, listed in the requirements notes. Future enhancements might include month-to-month storage, CSV import/export, charts and accessible browser testing. They are not implemented today.
-
-## Academic context
-
-The original academic work was completed in a group setting; this standalone extension was prepared afterward with AI assistance. The original files are preserved separately and were not overwritten. Before publishing, review course and team policies, verify individual contributions and ensure you can explain the new code and decisions accurately.
