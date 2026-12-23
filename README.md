@@ -1,3 +1,4 @@
+<img width="857" height="828" alt="Screenshot 2026-12-23 at 5 42 27 PM" src="https://github.com/user-attachments/assets/68a6e64b-9516-4645-b500-57a6e79d9186" />
 # Personal Budget Calculator
 
 A small Python web application for understanding monthly spending and savings allocations, based on a Software Engineering course project at Middle Georgia State University.
