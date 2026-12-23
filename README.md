@@ -1,9 +1,8 @@
 # Personal Budget Calculator
 
-A small Python web application for understanding monthly spending and savings allocations, based on a Software Engineering course team project at Middle Georgia State University.
+A small Python web application for understanding monthly spending and savings allocations, based on a Software Engineering course project at Middle Georgia State University.
 
-**Portfolio prototype (December 2026):** The original November 2026 academic review package documented stakeholder requirements and 20 written test specifications; it did not contain runnable software. This implementation, browser interface, executable tests and new documentation are an AI-assisted portfolio extension, not evidence that the course team delivered or approved this implementation. Gleanna Walker was one of the requirements engineers. Team attribution and any code publication permissions should be confirmed before public sharing.
-
+**Portfolio prototype (December 2026):** 
 ## Quick start
 
 Requires Python 3.10+; no third-party packages, database, accounts or API keys.
