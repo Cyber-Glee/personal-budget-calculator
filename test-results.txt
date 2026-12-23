@@ -1,0 +1,25 @@
+test_all_categories (test_budget.BudgetTests.test_all_categories) ... ok
+test_category_shape (test_budget.BudgetTests.test_category_shape) ... ok
+test_decimal_precision (test_budget.BudgetTests.test_decimal_precision) ... ok
+test_exact_balance (test_budget.BudgetTests.test_exact_balance) ... ok
+test_income_retained (test_budget.BudgetTests.test_income_retained) ... ok
+test_negative_remaining (test_budget.BudgetTests.test_negative_remaining) ... ok
+test_reject_invalid_expenses (test_budget.BudgetTests.test_reject_invalid_expenses) ... ok
+test_reject_invalid_income (test_budget.BudgetTests.test_reject_invalid_income) ... ok
+test_remaining (test_budget.BudgetTests.test_remaining) ... ok
+test_result_choice_and_labels (test_budget.BudgetTests.test_result_choice_and_labels) ... ok
+test_savings_once (test_budget.BudgetTests.test_savings_once) ... ok
+test_total (test_budget.BudgetTests.test_total) ... ok
+test_zero_every_category (test_budget.BudgetTests.test_zero_every_category) ... ok
+test_zero_expenses (test_budget.BudgetTests.test_zero_expenses) ... ok
+test_escaped_input (test_web.WebTests.test_escaped_input) ... ok
+test_expenses_selection (test_web.WebTests.test_expenses_selection) ... ok
+test_initial_form (test_web.WebTests.test_initial_form) ... ok
+test_invalid_and_correction (test_web.WebTests.test_invalid_and_correction) ... ok
+test_over_budget (test_web.WebTests.test_over_budget) ... ok
+test_sample (test_web.WebTests.test_sample) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 0.515s
+
+OK
