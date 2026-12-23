@@ -87,3 +87,10 @@ personal-budget-calculator/
 ## Limitations and next steps
 
 No bank sync, persistent storage, authentication or multi-user support. This is not a production financial system. The draft academic requirements left stakeholder approvals, interface style, rounding and invalid-selection behavior open. The prototype makes explicit decisions, listed in the requirements notes. Future enhancements might include month-to-month storage, CSV import/export, charts and accessible browser testing. They are not implemented today.
+
+## Live Demo
+
+[Launch the Personal Budget Calculator](https://gleanna-personal-budget-calculator.onrender.com)
+
+Hosted on Render. The initial load may take up to a
+minute due to free-tier hosting.
