@@ -107,7 +107,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--port", type=int, default=8000)
     args = parser.parse_args()
-    with ThreadingHTTPServer(("127.0.0.1", args.port), Handler) as server:
+    with ThreadingHTTPServer(("0.0.0.0", args.port), Handler) as server:
         print(f"Budget calculator: http://127.0.0.1:{server.server_port}")
         print("Press Ctrl+C to stop.")
         try:
